@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chaminzul — My Internet Programming Journey</title>
+  <meta name="claude:search" content="A personal portfolio page about learning internet programming in the SWE334 course, with a learning timeline, an error story, future goals and a demo buy-me-a-coffee section. Visitors pick a coffee amount, leave a name and message, and see a shared supporters board stored in Supabase. Editorial look on warm off-white with deep violet and lavender, large type and a coffee cup illustration.">
+  <meta name="description" content="SWE334 Интернэт програмчлалын хичээлээр туулсан миний аялал ба кофе хандивын хуудас.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Үндсэн агуулга руу шилжих</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Үндсэн цэс">
+      <a class="logo" href="#hero" aria-label="Нүүр хэсэг рүү буцах">cz<span>.</span></a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        <span class="sr-only">Цэс нээх</span>
+        <span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#challenge">Challenges</a></li>
+        <li><a href="#future">Future</a></li>
+        <li><a href="#coffee" class="nav-cta">Coffee</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 01 · HERO ============ -->
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <div class="hero-inner container">
+        <ul class="hero-labels" aria-label="Хичээлийн мэдээлэл">
+          <li>SWE334</li>
+          <li>2026</li>
+          <li>UFE</li>
+        </ul>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-hello reveal">Hello, I'm Chaminzul.</p>
+            <h1 class="hero-title reveal" id="heroTitle">
+              <span class="line">My <em>Internet</em></span>
+              <span class="line">Programming</span>
+              <span class="line">Journey<span class="dot">.</span></span>
+            </h1>
+            <p class="hero-quote reveal">Every line of code tells a story.</p>
+            <p class="hero-sub reveal">Код бичиж сурахаас эхэлсэн миний бүтээлч аялал. Энэ хичээл надад хоосон хуудсыг ажилладаг, хүмүүст хэрэгтэй вэб болгох итгэлийг өгсөн.</p>
+            <div class="hero-actions reveal">
+              <a class="btn btn-primary" href="#journey">
+                Explore My Journey
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 5v14M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="#coffee">Buy me a coffee</a>
+            </div>
+          </div>
+
+          <div class="hero-art reveal">
+            <svg class="hero-cup" viewBox="0 0 520 560" role="img" aria-labelledby="cupTitle">
+              <title id="cupTitle">Ягаан ба лаванда өнгөтэй, уур нь код хэлбэрээр дэгдэж буй 3D кофены аяга</title>
+              <defs>
+                <linearGradient id="cupBody" x1="0" x2="1">
+                  <stop offset="0" stop-color="#2A1885"/>
+                  <stop offset=".45" stop-color="#3922A8"/>
+                  <stop offset="1" stop-color="#5B45C9"/>
+                </linearGradient>
+                <linearGradient id="cupRim" x1="0" x2="1">
+                  <stop offset="0" stop-color="#B9A8FF"/>
+                  <stop offset="1" stop-color="#E4DCFF"/>
+                </linearGradient>
+                <radialGradient id="coffeeTop" cx=".45" cy=".4" r=".7">
+                  <stop offset="0" stop-color="#8A5A3C"/>
+                  <stop offset="1" stop-color="#3E2418"/>
+                </radialGradient>
+                <linearGradient id="saucer" x1="0" x2="1">
+                  <stop offset="0" stop-color="#D8CEFF"/>
+                  <stop offset="1" stop-color="#FFFFFF"/>
+                </linearGradient>
+              </defs>
+              <!-- soft backdrop blob -->
+              <circle cx="270" cy="300" r="210" fill="#B9A8FF" opacity=".28"/>
+              <circle cx="380" cy="150" r="60" fill="#F3D77B" opacity=".9" class="float f1"/>
+              <!-- saucer -->
+              <ellipse cx="260" cy="470" rx="200" ry="44" fill="#191727" opacity=".08"/>
+              <ellipse cx="260" cy="455" rx="190" ry="42" fill="url(#saucer)"/>
+              <ellipse cx="260" cy="448" rx="120" ry="22" fill="#CFC3FF"/>
+              <!-- handle -->
+              <path d="M370 300c70-10 86 90 10 110" fill="none" stroke="#2A1885" stroke-width="30" stroke-linecap="round"/>
+              <path d="M370 300c70-10 86 90 10 110" fill="none" stroke="#5B45C9" stroke-width="14" stroke-linecap="round" opacity=".6"/>
+              <!-- body -->
+              <path d="M140 250h250l-24 170c-4 26-26 36-50 36H214c-24 0-46-10-50-36z" fill="url(#cupBody)"/>
+              <path d="M170 270h24l-16 150c-1 8-12 8-13 0z" fill="#fff" opacity=".14"/>
+              <!-- rim + coffee -->
+              <ellipse cx="265" cy="250" rx="125" ry="30" fill="url(#cupRim)"/>
+              <ellipse cx="265" cy="254" rx="108" ry="22" fill="url(#coffeeTop)"/>
+              <path d="M235 252c14-12 46-12 60 0-14 10-46 10-60 0z" fill="#F3D77B" opacity=".55"/>
+              <!-- label on cup -->
+              <text x="262" y="355" text-anchor="middle" font-family="Inter Tight, Arial, sans-serif" font-size="34" font-weight="800" fill="#F8F7F4" letter-spacing="-1">&lt;/&gt;</text>
+              <!-- code steam -->
+              <g class="steam" fill="none" stroke="#3922A8" stroke-width="5" stroke-linecap="round" opacity=".75">
+                <path d="M225 210c-20-30 20-50 0-80s20-50 0-80"/>
+                <path d="M270 200c-20-30 20-50 0-80"/>
+                <path d="M315 210c-20-30 20-50 0-80s20-50 0-80"/>
+              </g>
+              <!-- floating code chips -->
+              <g class="float f2">
+                <rect x="20" y="120" width="128" height="44" rx="22" fill="#fff"/>
+                <text x="84" y="148" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#3922A8">&lt;html&gt;</text>
+              </g>
+              <g class="float f3">
+                <rect x="388" y="250" width="116" height="44" rx="22" fill="#191727"/>
+                <text x="446" y="278" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#B9A8FF">{ js }</text>
+              </g>
+              <g class="float f1">
+                <rect x="30" y="360" width="96" height="44" rx="22" fill="#F3D77B"/>
+                <text x="78" y="388" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#191727">.css</text>
+              </g>
+              <!-- sparkles -->
+              <path class="float f3" d="M440 80l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#3922A8"/>
+              <path class="float f2" d="M110 60l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#B9A8FF"/>
+            </svg>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#about" aria-label="Доош гүйлгэх">
+          <span class="scroll-line" aria-hidden="true"></span>
+          <span>Scroll</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about" aria-labelledby="aboutTitle">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow reveal">About me</p>
+          <h2 class="display reveal" id="aboutTitle">A little <em>about</em> me</h2>
+          <p class="lead reveal">Би СЭЗИС-ийн Мэдээллийн системийн чиглэлээр суралцаж буй оюутан. Дизайн болон кодын уулзвар дээр ажиллах дуртай — гоё харагдахаас гадна жинхэнэ ажилладаг зүйл бүтээхийг зорьдог.</p>
+          <p class="reveal">SWE334 хичээлийн эхэнд HTML таг хаахаа мартдаг байсан бол одоо семантик бүтэцтэй, хүртээмжтэй, утсан дээр ч эвдрэхгүй хуудсыг өөрөө угсарч, интернэтэд байршуулж чаддаг боллоо. Алдаа бүрээс нэг шинэ зүйл сурдаг гэдгийг ойлгосон.</p>
+
+          <ul class="skill-tags reveal" aria-label="Ур чадвар">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>UI/UX</li>
+          </ul>
+        </div>
+
+        <div class="about-visual reveal">
+          <figure class="portrait">
+            <svg viewBox="0 0 400 480" role="img" aria-labelledby="portraitTitle">
+              <title id="portraitTitle">Хөгжүүлэгчийн хийсвэр хөрөг: лаванда дэвсгэр дээрх нүүрний дүрс, дэлгэц ба кофены аяга</title>
+              <rect width="400" height="480" rx="28" fill="#B9A8FF"/>
+              <circle cx="300" cy="110" r="70" fill="#F3D77B"/>
+              <path d="M0 360c80-40 160 30 240-10s120-40 160-20v150H0z" fill="#3922A8"/>
+              <!-- head + shoulders -->
+              <circle cx="190" cy="200" r="66" fill="#191727"/>
+              <path d="M90 400c0-70 45-110 100-110s100 40 100 110z" fill="#191727"/>
+              <path d="M150 196c18 14 62 14 80 0" stroke="#B9A8FF" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <!-- laptop -->
+              <rect x="120" y="330" width="150" height="96" rx="10" fill="#F8F7F4"/>
+              <rect x="134" y="344" width="122" height="66" rx="4" fill="#191727"/>
+              <path d="M146 362h40M146 376h70M146 390h52" stroke="#B9A8FF" stroke-width="5" stroke-linecap="round"/>
+              <!-- small cup -->
+              <rect x="300" y="380" width="44" height="46" rx="8" fill="#F8F7F4"/>
+              <path d="M344 392c16 0 16 22 0 22" stroke="#F8F7F4" stroke-width="6" fill="none"/>
+            </svg>
+            <figcaption class="sr-only">Хийсвэр хөргийн зураг</figcaption>
+          </figure>
+          <ul class="info-labels" aria-label="Миний тухай товч">
+            <li><span>Role</span>Student</li>
+            <li><span>Major</span>Information Systems</li>
+            <li><span>Focus</span>Creative Developer</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 · JOURNEY ============ -->
+    <section class="journey section" id="journey" aria-labelledby="journeyTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Learning journey</p>
+          <h2 class="display reveal" id="journeyTitle">Миний <em>аялал</em></h2>
+          <p class="section-intro reveal">14 шатнаас надад хамгийн их өөрчлөлт авчирсан алхмууд. Шат бүрт сурсан гол зүйл ба жижиг кодын жишээ.</p>
+        </div>
+
+        <!-- Cards are generated from the journeySteps array in script.js -->
+        <ol class="timeline" id="timeline" aria-label="Сурсан шатуудын жагсаалт"></ol>
+        <noscript><p class="noscript">Аяллын картуудыг харахын тулд JavaScript идэвхжүүлнэ үү.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ 03 · BIGGEST CHALLENGE ============ -->
+    <section class="challenge section" id="challenge" aria-labelledby="challengeTitle">
+      <div class="container">
+        <div class="challenge-head">
+          <p class="eyebrow eyebrow-light reveal">Biggest challenge</p>
+          <h2 class="challenge-title reveal" id="challengeTitle">Every error<br>is a <em>lesson</em>.</h2>
+          <p class="challenge-intro reveal">Кофены самбар хуудсыг дахин ачаалахад алга болдог байсан. Энэ алдааг «Ажиллахгүй байвал» 4 алхмаар хэрхэн шийдсэнээ хуваалцъя.</p>
+        </div>
+
+        <div class="error-console reveal" aria-label="Алдааны мессеж">
+          <div class="console-bar" aria-hidden="true"><i></i><i></i><i></i><span>Console</span></div>
+          <pre><code><span class="c-err">✕ Uncaught TypeError:</span> supporters.forEach is not a function
+    at renderBoard (script.js:142)
+<span class="c-muted">› localStorage.getItem("supporters")</span>
+<span class="c-str">"[object Object],[object Object]"</span></code></pre>
+        </div>
+
+        <ol class="process" aria-label="Алдааг засах 4 алхам">
+          <li class="process-step reveal">
+            <span class="step-num">01</span>
+            <h3>Шинж тэмдэг</h3>
+            <p>Хандив нэмэхэд самбарт гарч ирдэг ч F5 дарахад бүх дэмжигч алга болж, Console улаан алдаа өгч байлаа.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num">02</span>
+            <h3>Давхарга</h3>
+            <p>HTML, CSS зөв байсан. Асуудал JavaScript-ийн хадгалалтын давхарга буюу localStorage-тэй харилцах хэсэгт байв.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num">03</span>
+            <h3>Яаж олсон</h3>
+            <p>DevTools → Application таб дээр утгыг харахад массив биш, "[object Object]" гэсэн текст хадгалагдсан байлаа.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num">04</span>
+            <h3>Яаж зассан</h3>
+            <p>Хадгалахдаа JSON.stringify, уншихдаа JSON.parse ашиглаж, гэмтсэн өгөгдөлд try/catch нэмээд хоосон массив буцаадаг болгосон.</p>
+          </li>
+        </ol>
+
+        <div class="fix-code reveal">
+          <p class="fix-label">The fix</p>
+          <pre><code><span class="c-muted">// Өмнө: объект текст болж хувирдаг байсан</span>
+localStorage.setItem("supporters", supporters);
+
+<span class="c-muted">// Дараа: JSON болгож хадгалж, буцааж задална</span>
+localStorage.setItem("supporters", <span class="c-key">JSON.stringify</span>(supporters));
+const list = <span class="c-key">JSON.parse</span>(localStorage.getItem("supporters")) || [];</code></pre>
+        </div>
+
+        <!-- Personal reflection: user's own words, saved locally -->
+        <form class="reflection reveal" id="reflectionForm" novalidate>
+          <div class="reflection-head">
+            <h3>Миний бодит туршлага</h3>
+            <p>Энэ алдаанаас юу сурснаа өөрийн үгээр бичээд хадгалаарай. Таны хөтөчид хадгалагдана.</p>
+          </div>
+          <label for="reflectionText">Миний тэмдэглэл</label>
+          <textarea id="reflectionText" name="reflection" rows="4" maxlength="600" placeholder="Жишээ нь: Алдааг уншиж сурах нь кодыг бичихээс дутуугүй чухал гэдгийг ойлгосон…"></textarea>
+          <div class="reflection-foot">
+            <button class="btn btn-light" type="submit">Тэмдэглэл хадгалах</button>
+            <p class="reflection-status" id="reflectionStatus" role="status" aria-live="polite"></p>
+          </div>
+          <blockquote class="reflection-saved" id="reflectionSaved" hidden></blockquote>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ 04 · NEXT STEPS ============ -->
+    <section class="future section" id="future" aria-labelledby="futureTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Next steps</p>
+          <h2 class="display reveal" id="futureTitle">Future <em>vision</em></h2>
+          <p class="section-intro reveal">Энэ хичээлийн дараа цааш юу сурч, юу бүтээхээр төлөвлөж байгаа гурван зорилго.</p>
+        </div>
+
+        <ol class="future-grid">
+          <li class="future-card reveal">
+            <span class="future-num">01</span>
+            <svg class="future-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="4" fill="currentColor"/><ellipse cx="24" cy="24" rx="20" ry="8" fill="none" stroke="currentColor" stroke-width="2.4"/><ellipse cx="24" cy="24" rx="20" ry="8" fill="none" stroke="currentColor" stroke-width="2.4" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="20" ry="8" fill="none" stroke="currentColor" stroke-width="2.4" transform="rotate(120 24 24)"/></svg>
+            <h3>Master React &amp; Frontend Development</h3>
+            <p>Компонент, state, hooks-ыг гүнзгий эзэмшиж, энэ сайтаа React дээр дахин бүтээнэ.</p>
+          </li>
+          <li class="future-card reveal">
+            <span class="future-num">02</span>
+            <svg class="future-icon" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="12" rx="16" ry="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8 12v12c0 3.3 7.2 6 16 6s16-2.7 16-6V12M8 24v12c0 3.3 7.2 6 16 6s16-2.7 16-6V24" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>
+            <h3>Explore Backend &amp; Database</h3>
+            <p>Node.js ба Supabase ашиглан дэмжигчдийн самбарыг бүх зочин хуваалцдаг бодит өгөгдлийн сан болгоно.</p>
+          </li>
+          <li class="future-card reveal">
+            <span class="future-num">03</span>
+            <svg class="future-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+            <h3>Build Real-world Digital Products</h3>
+            <p>Жижиг бизнес, оюутнуудад хэрэгтэй бүтээгдэхүүнийг дизайнаас deploy хүртэл өөрөө хийнэ.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 05 · BUY ME A COFFEE ============ -->
+    <section class="coffee section" id="coffee" aria-labelledby="coffeeTitle">
+      <div class="container coffee-grid">
+        <div class="coffee-intro">
+          <p class="eyebrow reveal">Buy me a coffee</p>
+          <h2 class="display reveal" id="coffeeTitle">Coffee makes <em>everything</em> better.</h2>
+          <p class="lead reveal">Нэг аяга кофе миний дараагийн бүтээлд урам өгнө.</p>
+
+          <div class="coffee-illustration reveal">
+            <svg viewBox="0 0 360 300" role="img" aria-labelledby="latteTitle">
+              <title id="latteTitle">Зүрхэн хээтэй латте кофены аяга, уур нь дээш дэгдэж байна</title>
+              <circle cx="180" cy="150" r="130" fill="#B9A8FF" opacity=".35"/>
+              <ellipse cx="180" cy="262" rx="130" ry="20" fill="#191727" opacity=".08"/>
+              <ellipse cx="180" cy="252" rx="122" ry="22" fill="#fff"/>
+              <path d="M262 150c48-4 52 66 0 70" fill="none" stroke="#3922A8" stroke-width="18" stroke-linecap="round"/>
+              <path d="M90 130h184l-18 104c-3 14-14 20-28 20H136c-14 0-25-6-28-20z" fill="#3922A8"/>
+              <ellipse cx="182" cy="130" rx="92" ry="20" fill="#E4DCFF"/>
+              <ellipse cx="182" cy="133" rx="80" ry="14" fill="#7A4A2E"/>
+              <path d="M182 142c-12-8-22-10-22-2 0 6 10 10 22 16 12-6 22-10 22-16 0-8-10-6-22 2z" fill="#F8F2E4"/>
+              <g class="steam" fill="none" stroke="#3922A8" stroke-width="4" stroke-linecap="round" opacity=".55">
+                <path d="M160 100c-14-20 14-34 0-54"/>
+                <path d="M204 100c-14-20 14-34 0-54"/>
+              </g>
+              <circle class="float f1" cx="300" cy="60" r="18" fill="#F3D77B"/>
+            </svg>
+          </div>
+
+          <p class="demo-note reveal">
+            <strong>Анхааруулга:</strong> Энэ нь хичээлийн демо хэсэг. Бодит төлбөр хийгдэхгүй, мөнгө шилжихгүй. Таны нэр, мессеж дэмжигчдийн нийтийн самбарт (Supabase) хадгалагдаж, бусад зочдод харагдана — нууц мэдээлэл бүү бичээрэй.
+          </p>
+        </div>
+
+        <div class="coffee-panel reveal">
+          <form id="coffeeForm" class="coffee-form" novalidate>
+            <fieldset class="coffee-options">
+              <legend>Кофены хэмжээ сонгох</legend>
+              <div class="option-row" id="coffeeOptions">
+                <button type="button" class="coffee-option is-selected" data-cups="1" aria-pressed="true">
+                  <span class="opt-cups" aria-hidden="true">☕</span>
+                  <span class="opt-name">1 Coffee</span>
+                  <span class="opt-price">5,000₮</span>
+                </button>
+                <button type="button" class="coffee-option" data-cups="2" aria-pressed="false">
+                  <span class="opt-cups" aria-hidden="true">☕☕</span>
+                  <span class="opt-name">2 Coffee</span>
+                  <span class="opt-price">10,000₮</span>
+                </button>
+                <button type="button" class="coffee-option" data-cups="4" aria-pressed="false">
+                  <span class="opt-cups" aria-hidden="true">☕☕☕☕</span>
+                  <span class="opt-name">4 Coffee</span>
+                  <span class="opt-price">20,000₮</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="supporterName">Нэр <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="supporterName" name="name" maxlength="40" autocomplete="name" required aria-describedby="nameError" placeholder="Таны нэр">
+              <p class="field-error" id="nameError" aria-live="polite"></p>
+              <p class="field-hint">Самбар дээр бүх зочинд харагдана.</p>
+            </div>
+
+            <div class="field">
+              <label for="supporterMessage">Мессеж</label>
+              <textarea id="supporterMessage" name="message" rows="3" maxlength="200" placeholder="Урам өгөх үг үлдээгээрэй…"></textarea>
+              <p class="char-count" id="charCount" aria-live="off">0 / 200</p>
+            </div>
+
+            <button class="btn btn-primary btn-donate" type="submit" id="donateBtn">
+              Хандивлах · <span id="donateAmount">5,000₮</span>
+            </button>
+
+            <div class="success" id="successMsg" role="status" aria-live="polite" hidden>
+              <span class="success-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <p id="successText"></p>
+            </div>
+          </form>
+
+          <div class="board" aria-labelledby="boardTitle">
+            <div class="board-head">
+              <h3 id="boardTitle">Дэмжигчдийн самбар</h3>
+              <p class="board-summary" id="boardSummary">☕ 0 кофе · 0₮</p>
+            </div>
+            <p class="sync-status" id="syncStatus" data-mode="loading" role="status">Ачаалж байна…</p>
+
+            <dl class="stats">
+              <div class="stat">
+                <dt>Нийт кофе</dt>
+                <dd id="statCoffee">0</dd>
+              </div>
+              <div class="stat">
+                <dt>Нийт дүн</dt>
+                <dd id="statMoney">0₮</dd>
+              </div>
+              <div class="stat">
+                <dt>Дэмжигч</dt>
+                <dd id="statSupporters">0</dd>
+              </div>
+            </dl>
+
+            <ul class="supporter-list" id="supporterList" aria-live="polite"></ul>
+            <p class="board-empty" id="boardEmpty">Одоогоор дэмжигч алга. Анхны кофег та авч өгөөрэй!</p>
+
+            <button class="link-btn" type="button" id="clearBoard" hidden>Самбарыг цэвэрлэх</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">CHAMINZUL<span>.</span></p>
+      <div class="footer-meta">
+        <p>SWE334 · INTERNET PROGRAMMING</p>
+        <p>Made with love &amp; coffee</p>
+        <p>© <span id="year">2026</span></p>
+      </div>
+      <a class="back-top" href="#top">
+        Back to top
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
