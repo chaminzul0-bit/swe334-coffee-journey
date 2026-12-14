@@ -12,25 +12,31 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Үндсэн агуулга руу шилжих</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Үндсэн агуулга руу шилжих</a>
 
   <!-- ============ NAVIGATION ============ -->
   <header class="site-header" id="top">
-    <nav class="nav" aria-label="Үндсэн цэс">
+    <nav class="nav" aria-label="Үндсэн цэс" data-i18n-aria="navLabel">
       <a class="logo" href="#hero" aria-label="Нүүр хэсэг рүү буцах">cz<span>.</span></a>
 
-      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
-        <span class="sr-only">Цэс нээх</span>
-        <span class="bar"></span><span class="bar"></span>
-      </button>
-
       <ul class="nav-menu" id="navMenu">
-        <li><a href="#about">About</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#challenge">Challenges</a></li>
-        <li><a href="#future">Future</a></li>
-        <li><a href="#coffee" class="nav-cta">Coffee</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#journey" data-i18n="nav.journey">Journey</a></li>
+        <li><a href="#challenge" data-i18n="nav.challenge">Challenges</a></li>
+        <li><a href="#future" data-i18n="nav.future">Future</a></li>
+        <li><a href="#coffee" class="nav-cta" data-i18n="nav.coffee">Coffee</a></li>
       </ul>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English">
+          <span class="lang-opt" data-lang="mn">MN</span>
+          <span class="lang-opt" data-lang="en">EN</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span class="sr-only">Цэс нээх</span>
+          <span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
     </nav>
   </header>
 
@@ -47,26 +53,26 @@
 
         <div class="hero-grid">
           <div class="hero-copy">
-            <p class="hero-hello reveal">Hello, I'm Chaminzul.</p>
+            <p class="hero-hello reveal" data-i18n="hero.hello">Hello, I'm Chaminzul.</p>
             <h1 class="hero-title reveal" id="heroTitle">
-              <span class="line">My <em>Internet</em></span>
-              <span class="line">Programming</span>
-              <span class="line">Journey<span class="dot">.</span></span>
+              <span class="line"><span data-i18n="hero.t1">My</span> <em data-i18n="hero.t2">Internet</em></span>
+              <span class="line" data-i18n="hero.t3">Programming</span>
+              <span class="line"><span data-i18n="hero.t4">Journey</span><span class="dot">.</span></span>
             </h1>
-            <p class="hero-quote reveal">Every line of code tells a story.</p>
-            <p class="hero-sub reveal">Код бичиж сурахаас эхэлсэн миний бүтээлч аялал. Энэ хичээл надад хоосон хуудсыг ажилладаг, хүмүүст хэрэгтэй вэб болгох итгэлийг өгсөн.</p>
+            <p class="hero-quote reveal" data-i18n="hero.quote">Every line of code tells a story.</p>
+            <p class="hero-sub reveal" data-i18n="hero.sub">Код бичиж сурахаас эхэлсэн миний бүтээлч аялал. Энэ хичээл надад хоосон хуудсыг ажилладаг, хүмүүст хэрэгтэй вэб болгох итгэлийг өгсөн.</p>
             <div class="hero-actions reveal">
               <a class="btn btn-primary" href="#journey">
-                Explore My Journey
+                <span data-i18n="hero.cta">Explore My Journey</span>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 5v14M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>
-              <a class="btn btn-ghost" href="#coffee">Buy me a coffee</a>
+              <a class="btn btn-ghost" href="#coffee" data-i18n="hero.cta2">Buy me a coffee</a>
             </div>
           </div>
 
           <div class="hero-art reveal">
             <svg class="hero-cup" viewBox="0 0 520 560" role="img" aria-labelledby="cupTitle">
-              <title id="cupTitle">Ягаан ба лаванда өнгөтэй, уур нь код хэлбэрээр дэгдэж буй 3D кофены аяга</title>
+              <title id="cupTitle" data-i18n="hero.art">Ягаан ба лаванда өнгөтэй, уур нь код хэлбэрээр дэгдэж буй 3D кофены аяга</title>
               <defs>
                 <linearGradient id="cupBody" x1="0" x2="1">
                   <stop offset="0" stop-color="#2A1885"/>
@@ -131,9 +137,9 @@
           </div>
         </div>
 
-        <a class="scroll-cue" href="#about" aria-label="Доош гүйлгэх">
+        <a class="scroll-cue" href="#about" aria-label="Доош гүйлгэх" data-i18n-aria="hero.scrollLabel">
           <span class="scroll-line" aria-hidden="true"></span>
-          <span>Scroll</span>
+          <span data-i18n="hero.scroll">Scroll</span>
         </a>
       </div>
     </section>
@@ -142,10 +148,10 @@
     <section class="about section" id="about" aria-labelledby="aboutTitle">
       <div class="container about-grid">
         <div class="about-copy">
-          <p class="eyebrow reveal">About me</p>
-          <h2 class="display reveal" id="aboutTitle">A little <em>about</em> me</h2>
-          <p class="lead reveal">Би СЭЗИС-ийн Мэдээллийн системийн чиглэлээр суралцаж буй оюутан. Дизайн болон кодын уулзвар дээр ажиллах дуртай — гоё харагдахаас гадна жинхэнэ ажилладаг зүйл бүтээхийг зорьдог.</p>
-          <p class="reveal">SWE334 хичээлийн эхэнд HTML таг хаахаа мартдаг байсан бол одоо семантик бүтэцтэй, хүртээмжтэй, утсан дээр ч эвдрэхгүй хуудсыг өөрөө угсарч, интернэтэд байршуулж чаддаг боллоо. Алдаа бүрээс нэг шинэ зүйл сурдаг гэдгийг ойлгосон.</p>
+          <p class="eyebrow reveal" data-i18n="about.eyebrow">About me</p>
+          <h2 class="display reveal" id="aboutTitle"><span data-i18n="about.t1">A little</span> <em data-i18n="about.t2">about</em> <span data-i18n="about.t3">me</span></h2>
+          <p class="lead reveal" data-i18n="about.lead">Би СЭЗИС-ийн Мэдээллийн системийн чиглэлээр суралцаж буй оюутан. Дизайн болон кодын уулзвар дээр ажиллах дуртай — гоё харагдахаас гадна жинхэнэ ажилладаг зүйл бүтээхийг зорьдог.</p>
+          <p class="reveal" data-i18n="about.p">SWE334 хичээлийн эхэнд HTML таг хаахаа мартдаг байсан бол одоо семантик бүтэцтэй, хүртээмжтэй, утсан дээр ч эвдрэхгүй хуудсыг өөрөө угсарч, интернэтэд байршуулж чаддаг боллоо. Алдаа бүрээс нэг шинэ зүйл сурдаг гэдгийг ойлгосон.</p>
 
           <ul class="skill-tags reveal" aria-label="Ур чадвар">
             <li>HTML</li>
@@ -158,7 +164,7 @@
         <div class="about-visual reveal">
           <figure class="portrait">
             <svg viewBox="0 0 400 480" role="img" aria-labelledby="portraitTitle">
-              <title id="portraitTitle">Хөгжүүлэгчийн хийсвэр хөрөг: лаванда дэвсгэр дээрх нүүрний дүрс, дэлгэц ба кофены аяга</title>
+              <title id="portraitTitle" data-i18n="about.art">Хөгжүүлэгчийн хийсвэр хөрөг: лаванда дэвсгэр дээрх нүүрний дүрс, дэлгэц ба кофены аяга</title>
               <rect width="400" height="480" rx="28" fill="#B9A8FF"/>
               <circle cx="300" cy="110" r="70" fill="#F3D77B"/>
               <path d="M0 360c80-40 160 30 240-10s120-40 160-20v150H0z" fill="#3922A8"/>
@@ -177,9 +183,9 @@
             <figcaption class="sr-only">Хийсвэр хөргийн зураг</figcaption>
           </figure>
           <ul class="info-labels" aria-label="Миний тухай товч">
-            <li><span>Role</span>Student</li>
-            <li><span>Major</span>Information Systems</li>
-            <li><span>Focus</span>Creative Developer</li>
+            <li><span data-i18n="about.roleK">Role</span><b data-i18n="about.roleV">Student</b></li>
+            <li><span data-i18n="about.majorK">Major</span><b data-i18n="about.majorV">Information Systems</b></li>
+            <li><span data-i18n="about.focusK">Focus</span><b data-i18n="about.focusV">Creative Developer</b></li>
           </ul>
         </div>
       </div>
@@ -189,9 +195,9 @@
     <section class="journey section" id="journey" aria-labelledby="journeyTitle">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow reveal">Learning journey</p>
-          <h2 class="display reveal" id="journeyTitle">Миний <em>аялал</em></h2>
-          <p class="section-intro reveal">14 шатнаас надад хамгийн их өөрчлөлт авчирсан алхмууд. Шат бүрт сурсан гол зүйл ба жижиг кодын жишээ.</p>
+          <p class="eyebrow reveal" data-i18n="journey.eyebrow">Learning journey</p>
+          <h2 class="display reveal" id="journeyTitle"><span data-i18n="journey.t1">Миний</span> <em data-i18n="journey.t2">аялал</em></h2>
+          <p class="section-intro reveal" data-i18n="journey.intro">14 шатнаас надад хамгийн их өөрчлөлт авчирсан алхмууд. Шат бүрт сурсан гол зүйл ба жижиг кодын жишээ.</p>
         </div>
 
         <!-- Cards are generated from the journeySteps array in script.js -->
@@ -204,9 +210,9 @@
     <section class="challenge section" id="challenge" aria-labelledby="challengeTitle">
       <div class="container">
         <div class="challenge-head">
-          <p class="eyebrow eyebrow-light reveal">Biggest challenge</p>
-          <h2 class="challenge-title reveal" id="challengeTitle">Every error<br>is a <em>lesson</em>.</h2>
-          <p class="challenge-intro reveal">Кофены самбар хуудсыг дахин ачаалахад алга болдог байсан. Энэ алдааг «Ажиллахгүй байвал» 4 алхмаар хэрхэн шийдсэнээ хуваалцъя.</p>
+          <p class="eyebrow eyebrow-light reveal" data-i18n="ch.eyebrow">Biggest challenge</p>
+          <h2 class="challenge-title reveal" id="challengeTitle"><span data-i18n="ch.t1">Every error</span><br><span data-i18n="ch.t2">is a</span> <em data-i18n="ch.t3">lesson</em>.</h2>
+          <p class="challenge-intro reveal" data-i18n="ch.intro">Кофены самбар хуудсыг дахин ачаалахад алга болдог байсан. Энэ алдааг «Ажиллахгүй байвал» 4 алхмаар хэрхэн шийдсэнээ хуваалцъя.</p>
         </div>
 
         <div class="error-console reveal" aria-label="Алдааны мессеж">
@@ -220,28 +226,28 @@
         <ol class="process" aria-label="Алдааг засах 4 алхам">
           <li class="process-step reveal">
             <span class="step-num">01</span>
-            <h3>Шинж тэмдэг</h3>
-            <p>Хандив нэмэхэд самбарт гарч ирдэг ч F5 дарахад бүх дэмжигч алга болж, Console улаан алдаа өгч байлаа.</p>
+            <h3 data-i18n="ch.s1h">Шинж тэмдэг</h3>
+            <p data-i18n="ch.s1p">Хандив нэмэхэд самбарт гарч ирдэг ч F5 дарахад бүх дэмжигч алга болж, Console улаан алдаа өгч байлаа.</p>
           </li>
           <li class="process-step reveal">
             <span class="step-num">02</span>
-            <h3>Давхарга</h3>
-            <p>HTML, CSS зөв байсан. Асуудал JavaScript-ийн хадгалалтын давхарга буюу localStorage-тэй харилцах хэсэгт байв.</p>
+            <h3 data-i18n="ch.s2h">Давхарга</h3>
+            <p data-i18n="ch.s2p">HTML, CSS зөв байсан. Асуудал JavaScript-ийн хадгалалтын давхарга буюу localStorage-тэй харилцах хэсэгт байв.</p>
           </li>
           <li class="process-step reveal">
             <span class="step-num">03</span>
-            <h3>Яаж олсон</h3>
-            <p>DevTools → Application таб дээр утгыг харахад массив биш, "[object Object]" гэсэн текст хадгалагдсан байлаа.</p>
+            <h3 data-i18n="ch.s3h">Яаж олсон</h3>
+            <p data-i18n="ch.s3p">DevTools → Application таб дээр утгыг харахад массив биш, "[object Object]" гэсэн текст хадгалагдсан байлаа.</p>
           </li>
           <li class="process-step reveal">
             <span class="step-num">04</span>
-            <h3>Яаж зассан</h3>
-            <p>Хадгалахдаа JSON.stringify, уншихдаа JSON.parse ашиглаж, гэмтсэн өгөгдөлд try/catch нэмээд хоосон массив буцаадаг болгосон.</p>
+            <h3 data-i18n="ch.s4h">Яаж зассан</h3>
+            <p data-i18n="ch.s4p">Хадгалахдаа JSON.stringify, уншихдаа JSON.parse ашиглаж, гэмтсэн өгөгдөлд try/catch нэмээд хоосон массив буцаадаг болгосон.</p>
           </li>
         </ol>
 
         <div class="fix-code reveal">
-          <p class="fix-label">The fix</p>
+          <p class="fix-label" data-i18n="ch.fix">The fix</p>
           <pre><code><span class="c-muted">// Өмнө: объект текст болж хувирдаг байсан</span>
 localStorage.setItem("supporters", supporters);
 
@@ -253,13 +259,13 @@ const list = <span class="c-key">JSON.parse</span>(localStorage.getItem("support
         <!-- Personal reflection: user's own words, saved locally -->
         <form class="reflection reveal" id="reflectionForm" novalidate>
           <div class="reflection-head">
-            <h3>Миний бодит туршлага</h3>
-            <p>Энэ алдаанаас юу сурснаа өөрийн үгээр бичээд хадгалаарай. Таны хөтөчид хадгалагдана.</p>
+            <h3 data-i18n="ch.refH">Миний бодит туршлага</h3>
+            <p data-i18n="ch.refP">Энэ алдаанаас юу сурснаа өөрийн үгээр бичээд хадгалаарай. Таны хөтөчид хадгалагдана.</p>
           </div>
-          <label for="reflectionText">Миний тэмдэглэл</label>
-          <textarea id="reflectionText" name="reflection" rows="4" maxlength="600" placeholder="Жишээ нь: Алдааг уншиж сурах нь кодыг бичихээс дутуугүй чухал гэдгийг ойлгосон…"></textarea>
+          <label for="reflectionText" data-i18n="ch.refLabel">Миний тэмдэглэл</label>
+          <textarea id="reflectionText" name="reflection" rows="4" maxlength="600" data-i18n-ph="ch.refPh" placeholder="Жишээ нь: Алдааг уншиж сурах нь кодыг бичихээс дутуугүй чухал гэдгийг ойлгосон…"></textarea>
           <div class="reflection-foot">
-            <button class="btn btn-light" type="submit">Тэмдэглэл хадгалах</button>
+            <button class="btn btn-light" type="submit" data-i18n="ch.refBtn">Тэмдэглэл хадгалах</button>
             <p class="reflection-status" id="reflectionStatus" role="status" aria-live="polite"></p>
           </div>
           <blockquote class="reflection-saved" id="reflectionSaved" hidden></blockquote>
@@ -271,29 +277,29 @@ const list = <span class="c-key">JSON.parse</span>(localStorage.getItem("support
     <section class="future section" id="future" aria-labelledby="futureTitle">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow reveal">Next steps</p>
-          <h2 class="display reveal" id="futureTitle">Future <em>vision</em></h2>
-          <p class="section-intro reveal">Энэ хичээлийн дараа цааш юу сурч, юу бүтээхээр төлөвлөж байгаа гурван зорилго.</p>
+          <p class="eyebrow reveal" data-i18n="fu.eyebrow">Next steps</p>
+          <h2 class="display reveal" id="futureTitle"><span data-i18n="fu.t1">Future</span> <em data-i18n="fu.t2">vision</em></h2>
+          <p class="section-intro reveal" data-i18n="fu.intro">Энэ хичээлийн дараа цааш юу сурч, юу бүтээхээр төлөвлөж байгаа гурван зорилго.</p>
         </div>
 
         <ol class="future-grid">
           <li class="future-card reveal">
             <span class="future-num">01</span>
             <svg class="future-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="4" fill="currentColor"/><ellipse cx="24" cy="24" rx="20" ry="8" fill="none" stroke="currentColor" stroke-width="2.4"/><ellipse cx="24" cy="24" rx="20" ry="8" fill="none" stroke="currentColor" stroke-width="2.4" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="20" ry="8" fill="none" stroke="currentColor" stroke-width="2.4" transform="rotate(120 24 24)"/></svg>
-            <h3>Master React &amp; Frontend Development</h3>
-            <p>Компонент, state, hooks-ыг гүнзгий эзэмшиж, энэ сайтаа React дээр дахин бүтээнэ.</p>
+            <h3 data-i18n="fu.c1h">Master React &amp; Frontend Development</h3>
+            <p data-i18n="fu.c1p">Компонент, state, hooks-ыг гүнзгий эзэмшиж, энэ сайтаа React дээр дахин бүтээнэ.</p>
           </li>
           <li class="future-card reveal">
             <span class="future-num">02</span>
             <svg class="future-icon" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="12" rx="16" ry="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8 12v12c0 3.3 7.2 6 16 6s16-2.7 16-6V12M8 24v12c0 3.3 7.2 6 16 6s16-2.7 16-6V24" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>
-            <h3>Explore Backend &amp; Database</h3>
-            <p>Node.js ба Supabase ашиглан дэмжигчдийн самбарыг бүх зочин хуваалцдаг бодит өгөгдлийн сан болгоно.</p>
+            <h3 data-i18n="fu.c2h">Explore Backend &amp; Database</h3>
+            <p data-i18n="fu.c2p">Node.js ба Supabase ашиглан дэмжигчдийн самбарыг бүх зочин хуваалцдаг бодит өгөгдлийн сан болгоно.</p>
           </li>
           <li class="future-card reveal">
             <span class="future-num">03</span>
             <svg class="future-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
-            <h3>Build Real-world Digital Products</h3>
-            <p>Жижиг бизнес, оюутнуудад хэрэгтэй бүтээгдэхүүнийг дизайнаас deploy хүртэл өөрөө хийнэ.</p>
+            <h3 data-i18n="fu.c3h">Build Real-world Digital Products</h3>
+            <p data-i18n="fu.c3p">Жижиг бизнес, оюутнуудад хэрэгтэй бүтээгдэхүүнийг дизайнаас deploy хүртэл өөрөө хийнэ.</p>
           </li>
         </ol>
       </div>
@@ -303,13 +309,13 @@ const list = <span class="c-key">JSON.parse</span>(localStorage.getItem("support
     <section class="coffee section" id="coffee" aria-labelledby="coffeeTitle">
       <div class="container coffee-grid">
         <div class="coffee-intro">
-          <p class="eyebrow reveal">Buy me a coffee</p>
-          <h2 class="display reveal" id="coffeeTitle">Coffee makes <em>everything</em> better.</h2>
-          <p class="lead reveal">Нэг аяга кофе миний дараагийн бүтээлд урам өгнө.</p>
+          <p class="eyebrow reveal" data-i18n="co.eyebrow">Buy me a coffee</p>
+          <h2 class="display reveal" id="coffeeTitle"><span data-i18n="co.t1">Coffee makes</span> <em data-i18n="co.t2">everything</em> <span data-i18n="co.t3">better.</span></h2>
+          <p class="lead reveal" data-i18n="co.lead">Нэг аяга кофе миний дараагийн бүтээлд урам өгнө.</p>
 
           <div class="coffee-illustration reveal">
             <svg viewBox="0 0 360 300" role="img" aria-labelledby="latteTitle">
-              <title id="latteTitle">Зүрхэн хээтэй латте кофены аяга, уур нь дээш дэгдэж байна</title>
+              <title id="latteTitle" data-i18n="co.art">Зүрхэн хээтэй латте кофены аяга, уур нь дээш дэгдэж байна</title>
               <circle cx="180" cy="150" r="130" fill="#B9A8FF" opacity=".35"/>
               <ellipse cx="180" cy="262" rx="130" ry="20" fill="#191727" opacity=".08"/>
               <ellipse cx="180" cy="252" rx="122" ry="22" fill="#fff"/>
@@ -327,48 +333,48 @@ const list = <span class="c-key">JSON.parse</span>(localStorage.getItem("support
           </div>
 
           <p class="demo-note reveal">
-            <strong>Анхааруулга:</strong> Энэ нь хичээлийн демо хэсэг. Бодит төлбөр хийгдэхгүй, мөнгө шилжихгүй. Таны нэр, мессеж дэмжигчдийн нийтийн самбарт (Supabase) хадгалагдаж, бусад зочдод харагдана — нууц мэдээлэл бүү бичээрэй.
+            <strong data-i18n="co.noteK">Анхааруулга:</strong> <span data-i18n="co.note">Энэ нь хичээлийн демо хэсэг. Бодит төлбөр хийгдэхгүй, мөнгө шилжихгүй. Таны нэр, мессеж дэмжигчдийн нийтийн самбарт (Supabase) хадгалагдаж, бусад зочдод харагдана — нууц мэдээлэл бүү бичээрэй.</span>
           </p>
         </div>
 
         <div class="coffee-panel reveal">
           <form id="coffeeForm" class="coffee-form" novalidate>
             <fieldset class="coffee-options">
-              <legend>Кофены хэмжээ сонгох</legend>
+              <legend data-i18n="co.legend">Кофены хэмжээ сонгох</legend>
               <div class="option-row" id="coffeeOptions">
                 <button type="button" class="coffee-option is-selected" data-cups="1" aria-pressed="true">
                   <span class="opt-cups" aria-hidden="true">☕</span>
-                  <span class="opt-name">1 Coffee</span>
+                  <span class="opt-name" data-i18n="co.o1">1 Coffee</span>
                   <span class="opt-price">5,000₮</span>
                 </button>
                 <button type="button" class="coffee-option" data-cups="2" aria-pressed="false">
                   <span class="opt-cups" aria-hidden="true">☕☕</span>
-                  <span class="opt-name">2 Coffee</span>
+                  <span class="opt-name" data-i18n="co.o2">2 Coffee</span>
                   <span class="opt-price">10,000₮</span>
                 </button>
                 <button type="button" class="coffee-option" data-cups="4" aria-pressed="false">
                   <span class="opt-cups" aria-hidden="true">☕☕☕☕</span>
-                  <span class="opt-name">4 Coffee</span>
+                  <span class="opt-name" data-i18n="co.o4">4 Coffee</span>
                   <span class="opt-price">20,000₮</span>
                 </button>
               </div>
             </fieldset>
 
             <div class="field">
-              <label for="supporterName">Нэр <span class="req" aria-hidden="true">*</span></label>
-              <input type="text" id="supporterName" name="name" maxlength="40" autocomplete="name" required aria-describedby="nameError" placeholder="Таны нэр">
+              <label for="supporterName"><span data-i18n="co.name">Нэр</span> <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="supporterName" name="name" maxlength="40" autocomplete="name" required aria-describedby="nameError" data-i18n-ph="co.namePh" placeholder="Таны нэр">
               <p class="field-error" id="nameError" aria-live="polite"></p>
-              <p class="field-hint">Самбар дээр бүх зочинд харагдана.</p>
+              <p class="field-hint" data-i18n="co.hint">Самбар дээр бүх зочинд харагдана.</p>
             </div>
 
             <div class="field">
-              <label for="supporterMessage">Мессеж</label>
-              <textarea id="supporterMessage" name="message" rows="3" maxlength="200" placeholder="Урам өгөх үг үлдээгээрэй…"></textarea>
+              <label for="supporterMessage" data-i18n="co.msg">Мессеж</label>
+              <textarea id="supporterMessage" name="message" rows="3" maxlength="200" data-i18n-ph="co.msgPh" placeholder="Урам өгөх үг үлдээгээрэй…"></textarea>
               <p class="char-count" id="charCount" aria-live="off">0 / 200</p>
             </div>
 
             <button class="btn btn-primary btn-donate" type="submit" id="donateBtn">
-              Хандивлах · <span id="donateAmount">5,000₮</span>
+              <span id="donateLabel" data-i18n="co.donate">Хандивлах</span> · <span id="donateAmount">5,000₮</span>
             </button>
 
             <div class="success" id="successMsg" role="status" aria-live="polite" hidden>
@@ -381,28 +387,28 @@ const list = <span class="c-key">JSON.parse</span>(localStorage.getItem("support
 
           <div class="board" aria-labelledby="boardTitle">
             <div class="board-head">
-              <h3 id="boardTitle">Дэмжигчдийн самбар</h3>
+              <h3 id="boardTitle" data-i18n="co.board">Дэмжигчдийн самбар</h3>
               <p class="board-summary" id="boardSummary">☕ 0 кофе · 0₮</p>
             </div>
             <p class="sync-status" id="syncStatus" data-mode="loading" role="status">Ачаалж байна…</p>
 
             <dl class="stats">
               <div class="stat">
-                <dt>Нийт кофе</dt>
+                <dt data-i18n="co.stCups">Нийт кофе</dt>
                 <dd id="statCoffee">0</dd>
               </div>
               <div class="stat">
-                <dt>Нийт дүн</dt>
+                <dt data-i18n="co.stMoney">Нийт дүн</dt>
                 <dd id="statMoney">0₮</dd>
               </div>
               <div class="stat">
-                <dt>Дэмжигч</dt>
+                <dt data-i18n="co.stPeople">Дэмжигч</dt>
                 <dd id="statSupporters">0</dd>
               </div>
             </dl>
 
             <ul class="supporter-list" id="supporterList" aria-live="polite"></ul>
-            <p class="board-empty" id="boardEmpty">Одоогоор дэмжигч алга. Анхны кофег та авч өгөөрэй!</p>
+            <p class="board-empty" id="boardEmpty" data-i18n="co.empty">Одоогоор дэмжигч алга. Анхны кофег та авч өгөөрэй!</p>
 
             <button class="link-btn" type="button" id="clearBoard" hidden>Самбарыг цэвэрлэх</button>
           </div>
@@ -418,11 +424,11 @@ const list = <span class="c-key">JSON.parse</span>(localStorage.getItem("support
       <p class="footer-brand">CHAMINZUL<span>.</span></p>
       <div class="footer-meta">
         <p>SWE334 · INTERNET PROGRAMMING</p>
-        <p>Made with love &amp; coffee</p>
+        <p data-i18n="ft.made">Made with love &amp; coffee</p>
         <p>© <span id="year">2026</span></p>
       </div>
       <a class="back-top" href="#top">
-        Back to top
+        <span data-i18n="ft.top">Back to top</span>
         <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
     </div>

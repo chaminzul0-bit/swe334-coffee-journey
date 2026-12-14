@@ -1055,3 +1055,38 @@ code { font-family: var(--font-mono); }
 .sync-status[data-mode="online"]::before { background: #2FA05A; box-shadow: 0 0 0 4px rgba(47, 160, 90, .18); }
 .sync-status[data-mode="loading"]::before { animation: blink 1s ease-in-out infinite; }
 @keyframes blink { 50% { opacity: .2; } }
+
+/* ---------- Language switcher (MN / EN) ---------- */
+.nav-actions { display: flex; align-items: center; gap: 8px; }
+.lang-toggle {
+  position: relative;
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  height: 46px;
+  padding: 4px;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+.lang-opt {
+  display: grid;
+  place-items: center;
+  min-width: 38px;
+  height: 100%;
+  border-radius: 999px;
+  color: var(--muted);
+  transition: background-color .3s var(--ease), color .3s;
+}
+.lang-opt.is-current { background: var(--ink); color: #fff; }
+.lang-toggle:hover { border-color: var(--violet); }
+
+.info-labels li b { font-weight: 600; }
+
+/* Mongolian words are longer: keep the big titles inside the screen */
+html[lang="mn"] .hero-title { font-size: clamp(34px, 8.6vw, 112px); letter-spacing: -0.045em; }
+html[lang="mn"] .challenge-title { font-size: clamp(38px, 8.4vw, 112px); }
+html[lang="mn"] .display { font-size: clamp(36px, 7vw, 88px); }
